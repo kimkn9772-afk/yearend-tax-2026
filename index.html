@@ -626,6 +626,38 @@
   @media (max-width:480px){.topbar{align-items:center}.topbar h1{font-size:19px;white-space:nowrap}.topbar .brand{font-size:11px}}
   @media (max-width:359px){.topbar .brand{display:none}}
   .still *,.still *::before{transition:none!important}
+
+  .top-notice {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    margin: 0 0 14px;
+    padding: 12px 14px;
+    border-radius: 14px;
+    background: #fff8ea;
+    border: 1px solid #f0d7a2;
+    color: #5c4314;
+    font-size: 13px;
+    line-height: 1.5;
+    word-break: keep-all;
+  }
+  .top-notice .ni {
+    flex: 0 0 auto;
+    font-size: 15px;
+    line-height: 1.35;
+  }
+  .top-notice strong {
+    color: #463109;
+    font-weight: 700;
+  }
+  @media (prefers-color-scheme: dark) {
+    .top-notice {
+      background: #2f2616;
+      border-color: #6b5324;
+      color: #f4dfae;
+    }
+    .top-notice strong { color: #ffe8b8; }
+  }
 </style>
 </head>
 <body>
@@ -633,6 +665,11 @@
   <div class="topbar">
     <h1>2026 연말정산 간편 계산기</h1>
     <div class="brand">내알노 · 무로그인 무료</div>
+  </div>
+
+  <div class="top-notice" role="note" aria-label="주의사항">
+    <span class="ni">⚠️</span>
+    <div><strong>참고용 모의 계산입니다.</strong> 기본값은 연봉 기준 표준 추정치로 자동 입력되며, 실제 원천징수액·공제액에 따라 <strong>환급(+) 대신 추가 납부(−)</strong>가 나올 수 있어요. 정확한 금액은 국세청 홈택스(연말정산 간소화)에서 확인해 주세요.</div>
   </div>
 
   <div class="layout">
